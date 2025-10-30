@@ -26,7 +26,7 @@ app.use(cookieParser());
 
 app.use(
   cors({
-    origin: "https://learning-management-system-o8um.onrender.com",
+    origin: "https://lms-c017.onrender.com",
     credentials: true,
   })
 );

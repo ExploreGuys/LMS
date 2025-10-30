@@ -39,8 +39,8 @@ export const createCheckoutSession = async (req, res) => {
         },
       ],
       mode: "payment",
-      success_url: `https://learning-management-system-o8um.onrender.com/course-progress/${courseId}`, // once payment successful redirect to course progress page
-      cancel_url: `https://learning-management-system-o8um.onrender.com/${courseId}`,
+      success_url: `https://lms-c017.onrender.com/course-progress/${courseId}`, // once payment successful redirect to course progress page
+      cancel_url: `https://lms-c017.onrender.com/${courseId}`,
       metadata: {
         courseId: courseId,
         userId: userId,

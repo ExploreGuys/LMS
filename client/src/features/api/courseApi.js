@@ -1,6 +1,6 @@
 import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 
-const COURSE_API =  "https://learning-management-system-o8um.onrender.com/api/v1/course";
+const COURSE_API =  "https://lms-c017.onrender.com/api/v1/course";
 
 export const courseApi = createApi({
   reducerPath: "courseApi",
